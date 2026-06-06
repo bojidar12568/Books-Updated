@@ -1,0 +1,31 @@
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+input[type="text"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#add-btn {
+    background-color: #23a742;
+    
+}
+
+
+#delete-btn {
+    background-color: #ec3749;
+}
+
+#reset-storage-btn {
+    background-color: #f3b807;
+}
